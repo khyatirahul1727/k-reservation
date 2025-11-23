@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  backend:
+    build: ./backend
+    container_name: kreservations-backend
+    ports:
+      - "4000:4000"
+    restart: unless-stopped
+  frontend:
+    build: ./frontend
+    container_name: kreservations-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped

@@ -1,0 +1,142 @@
+body{
+    margin:0; 
+    background-color: #FFFFFF;
+    font-family: "Roboto", sans-serif;
+    min-height: 100vh;
+}
+.container{
+    margin:20px auto; 
+    padding:20px;
+}
+.mainBlock{
+    display:flex; gap:20px
+}
+h1, h3{
+    color: #000;
+    font-family: "Lora", serif;
+    font-weight: 600;
+}
+
+hr{
+    border: none;
+    border-top: solid 1px #dbded7;
+}
+
+.details, .availability{
+    background-color: #f8fbf4;
+    border-radius: 10px;
+    padding: 2rem;
+}
+
+.details label{
+    font-size: 0.95rem;
+    font-style: italic;
+}
+
+select, input{
+    -webkit-appearance: none; 
+    -moz-appearance: none;    
+    appearance: none;
+    background-image: none;
+    padding: .5rem;
+    font-size: small;
+    border: 1px solid #dbded7;
+    border-radius: 5;
+    background-color: #f8fbf4;
+    color:#777974;
+    width: 100%;
+}
+
+input::placeholder{
+    font-family: "Roboto", sans-serif;
+    font-size: small;
+    font-weight: lighter;
+}
+
+button{
+    -webkit-appearance: none; 
+    -moz-appearance: none;    
+    appearance: none;
+    background-color: #68A38E;
+    margin-right: 2rem;
+    padding: 10px 20px;
+    color: #f8fbf4;
+    font-size: medium;
+    border-radius: 5px;
+    border: none;
+}
+
+button:hover{
+    color: #68A38E;
+    border: 1px solid #68A38E;
+    background-color: #F5F5F5;
+    cursor: pointer;
+}
+
+.details span{
+    display: inline-block;
+    color: #68A38E;
+}
+
+input[type="checkbox"]{
+    background-color: #FFFFFF;
+    height: 1rem;
+    width: 1rem;
+    border: 1px solid #68A38E;
+    border-radius: 100%;
+    position: relative;
+    top: 7px;
+    left: 2px;
+}
+
+.details input[type="checkbox"]:checked{
+    background-color: #68A38E;
+}
+
+.availability h5{
+    margin: 0;
+    font-weight: bold;
+    color: #68A38E;
+}
+
+.availability p{
+    font-size: medium;
+    font-weight: 200;
+}
+
+.status, .availability li{
+    font-style: italic;
+    font-weight: 400;
+    color: #68A38E;
+
+}
+.availability button{
+    height: 35px;
+    width: 35px;
+    padding: .5rem;
+    margin: 1px 0 0 0;
+}
+.availability h4{
+    font-weight: normal;
+    margin: 1rem 0 .6rem 0;
+    font-size: medium;
+}
+
+.availability ul{
+    margin: 0;
+}
+
+.quickactn{
+    margin: auto 25px;
+}
+
+@media (max-width: 600px){
+    .mainBlock{
+        display: block;
+    }
+
+    .details, .availability{
+        margin-bottom: 20px;
+    }
+    
+}
