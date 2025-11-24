@@ -40,9 +40,9 @@ import { HttpClient } from '@angular/common/http';
             </div>
             <label><span>*Name:</span><input name="name"[(ngModel)]="selection.name" placeholder= "e.g. Jane Doe"required/></label>
             <div style="height:8px"></div>
-            <label><span>Email:</span><input name="email"[(ngModel)]="selection.email"placeholder="e.g. abc@gmail.com"/></label><br/>
+            <label><span>Email:</span><input name="email" type="email" [(ngModel)]="selection.email"placeholder="e.g. abc@gmail.com"/></label><br/>
             <div style="height:8px"></div>
-            <label><span>*Phone:</span><input name="number"[(ngModel)]="selection.phone" placeholder="e.g. (111) 111 1111" required/></label>
+            <label><span>*Phone:</span><input name="number" type="tel"[(ngModel)]="selection.phone" placeholder="e.g. (111) 111 1111" required/></label>
             
             <div style="margin-top:12px"><button (click)="prev()">Back</button> <button (click)="next()" [disabled]="step1Form.invalid">Next</button></div>
           </form>
